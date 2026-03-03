@@ -1,0 +1,56 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: black;
+    color: azure;
+    
+}
+
+h1 {
+    color: burlywood;
+    font-weight: bolder;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: underline;
+    text-shadow: 3px 1px;
+    padding: 20px;
+}
+
+a {
+    color: blanchedalmond;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: cyan;
+}
+
+ul>li {
+    font-weight: bolder;
+}
+
+h1+p {
+    background-color: darkgrey;
+}
+
+ul li:hover {
+    color: darkorange;
+}
+
+ul li :nth-child(3) {
+    background-color: blue;
+
+}
+
+ul li ::before {
+    content: icon;
+}
+
+ul li ::after {
+    content: icon;
+}
+
+p::first-letter {
+    color: rgba(193, 183, 233, 0.853);
+    font-size: 250%;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
